@@ -12,6 +12,18 @@ Conditional Access evaluates signals such as user, location, device or risk wher
 
 Zero Trust emphasizes explicit verification, least privilege and assuming breach. Defense in depth layers independent protections from identity and network boundaries to workload and data controls. Microsoft Defender for Cloud can assess cloud security posture and supply workload protection capabilities with applicable plans. Review recommendations in context and track remediation. For a catalog application, combine managed identity, scoped resource access and restricted network paths, then use monitoring and posture recommendations to test whether those layers are functioning.
 
+## Key points
+
+- **Microsoft Entra ID**: cloud identity, sign-in, app access and identity administration.
+- **Microsoft Entra Domain Services**: managed domain features (domain join, LDAP, Kerberos/NTLM) for legacy apps.
+- **SSO** reuses one sign-in across supported apps. **MFA** combines factor categories. **Passwordless** removes the reusable password (e.g. a key unlocked by PIN or biometric).
+- **External identities** (guests, customers) enable collaboration. Guests don't automatically get access to everything.
+- **Conditional Access**: if-then rules using signals (user, location, device, risk) to block access or require MFA.
+- **Azure RBAC** = actions on Azure *resources* at a scope. **Entra directory roles** = *directory* administration. Passing sign-in doesn't grant resource access.
+- **Zero Trust**: verify explicitly, use least privilege, assume breach.
+- **Defense in depth**: layered protections from identity and network down to workload and data.
+- **Microsoft Defender for Cloud**: assesses security posture and protects workloads, with recommendations to track.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

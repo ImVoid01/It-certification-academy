@@ -12,6 +12,18 @@ Encryption transforms information so authorized holders of suitable key material
 
 Governance sets direction, roles and decision authority. Risk management identifies and treats uncertainty. Compliance evaluates obligations, such as legal requirements, commitments and policies. A library adopting a cloud records tool can assign a service owner, capture risks in a register and verify controls with a regular access review. Use testing evidence and explicit exceptions when evaluating compliance. Protection can fail even when a policy exists. Equally, an effective technical safeguard should be connected to ownership and a defined requirement.
 
+## Key points
+
+- **Shared responsibility**: the provider secures what it operates; the customer governs its people, apps, data, identity and sharing. With a VM, the customer manages the OS.
+- Document control ownership down to individual controls, and check the service terms.
+- **Defense in depth**: layered safeguards (identity, network, permissions, encryption).
+- **Zero Trust**: verify explicitly, use least privilege, assume breach. Network location is only a signal.
+- **Encryption**: reversible with the right key; protects confidentiality.
+- **Hashing**: a fixed-length digest, not reversible; detects changes.
+- **Digital signatures**: verify integrity *and* origin using a trusted public key.
+- **Governance** = direction and decision rights. **Risk** = identify and treat uncertainty. **Compliance** = meet obligations, backed by evidence.
+- A policy on paper doesn't prove protection. A technical control still needs an owner and a defined requirement.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

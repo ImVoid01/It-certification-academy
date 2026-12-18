@@ -23,6 +23,16 @@ flowchart TD
   A --> D["Restricted record database"]
 ```
 
+## Key points
+
+- Put systems with different trust levels in separate **network zones** (e.g. a guest kiosk can reach the catalog, never payroll).
+- **VLANs** separate broadcast domains logically. A firewall must still enforce which routed flows are allowed.
+- **Segment** applications and databases; allow only the required paths; manage and log admin access.
+- **Defense in depth**: several different safeguards, so one failure doesn't expose everything.
+- **Micro-segmentation**: fine-grained rules between individual workloads (e.g. isolating AI experiments from production data).
+- Inventory legitimate flows before tightening rules, then test critical paths and check logs.
+- **Zero Trust**: network location alone never establishes trust. Decide per resource, identity and context; use least privilege; re-evaluate when conditions change.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

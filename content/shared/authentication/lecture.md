@@ -56,6 +56,21 @@ If the contractor cannot prove control of the enrolled key, investigate the auth
 
 When studying, describe the evidence being checked and the action being requested separately. A facial scan on a phone might unlock a credential used during authentication. A purchase limit assigned to a role is an authorization rule. If both are present, identify which step the question asks about.
 
+## Key points
+
+- **Identification** = claiming an account (username). **Authentication** = proving control of an authenticator. **Authorization** = deciding whether this identity may do this action on this resource.
+- Passing authentication doesn't make every request allowed. Authorization is checked per action and per resource.
+- Factor types: **something you know** (password), **something you have** (phone, security key), **something you are** (biometric).
+- A username + password = **one** factor. Two passwords are still one factor category.
+- **MFA** needs evidence from **two or more different categories**. It reduces the harm of leaked passwords but codes can still be phished.
+- **Phishing-resistant** authenticators bind their proof to the real service, so it can't be replayed elsewhere.
+- A local PIN or fingerprint may only *unlock* a credential; the service verifies the signed challenge, not the biometric.
+- **Session tokens** (often cookies) carry a sign-in forward, so they must be protected. Sensitive actions may require re-authentication.
+- Weak **password reset and recovery** can undermine strong sign-in.
+- An **identity provider** can authenticate for many apps; each app validates the token (audience, issuer, freshness) and applies its own authorization.
+- Ending access: removing a group changes authorization; disabling the account stops sign-ins. Also expire sessions and tokens and verify both effects.
+- Sign-in failure → check authentication. Access denied after sign-in → check roles and policy.
+
 ## References
 
 - [NIST SP 800-63B-4, Authentication and Authenticator Management](https://pages.nist.gov/800-63-4/sp800-63b.html), accessed December 9, 2026.

@@ -25,6 +25,16 @@ flowchart TD
   A -->|Yes| G["Allow operation"]
 ```
 
+## Key points
+
+- **Conditional Access**: an if-then policy engine. **Signals** (user or group, app, device state, location, risk) → **decision** (block, or grant with controls such as MFA or a compliant device) plus optional **session controls**.
+- Scope policies deliberately, check licensing and keep **emergency access accounts** before enforcing broadly.
+- **Report-only mode** shows how a policy *would* act without enforcing it. Pilot and review first.
+- **Microsoft Entra roles** = permissions for **directory administration** (e.g. User Administrator, Security Reader).
+- **Azure RBAC** = permissions for **Azure resources** (e.g. VMs, resource groups).
+- Assign the minimum role at the minimum scope and review privileged memberships.
+- Blocked before reaching the app → check **Conditional Access**. Signed in but can't perform an action → check **roles and permissions**.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

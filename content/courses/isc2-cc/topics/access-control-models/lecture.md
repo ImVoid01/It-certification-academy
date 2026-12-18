@@ -12,6 +12,17 @@ Real services can layer models. A role might make a staff member eligible to upd
 
 Separation of duties requires distinct people or identities to carry out sensitive steps. A technician proposes an equipment disposal and a supervisor approves it. Both may have least-privilege roles, and the separation prevents either role from completing the whole operation alone. An AI bot that drafts changes should have access to create proposals. Route deployment to a distinct identity or workflow with its own approval and audit trail.
 
+## Key points
+
+- An access rule = **subject + action + resource + conditions**.
+- **Least privilege**: grant only what the job needs; make temporary admin access approved, time-limited and confirmed removed.
+- **DAC**: the resource owner decides who gets access (e.g. sharing a file).
+- **MAC**: central policy with labels and clearances; users can't override it by sharing.
+- **RBAC**: permissions attach to job roles; users get roles.
+- **ABAC**: decisions use attributes such as branch, sensitivity or device compliance.
+- Real systems often layer models (a role grants eligibility, attributes narrow it). Ask what the decision is based on.
+- **Separation of duties**: different people or identities handle sensitive steps (one proposes, another approves). This applies to bots and AI agents too.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

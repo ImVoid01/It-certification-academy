@@ -12,6 +12,17 @@ A library wants to check whether staff handle unverified entry requests consiste
 
 For an AI workflow, threat modeling can surface risks such as sensitive data being passed to an unapproved service or unreviewed outputs triggering changes. Validate the policy boundary and check that monitors capture enough information for responders. Record findings with owners, corrective actions, and a plan to verify fixes. The goal is better readiness and measured improvement.
 
+## Key points
+
+- **Vulnerability scan**: finds *suspected* weaknesses. Results need validation and prioritization (false positives and misses happen).
+- **Static analysis**: inspects code without running it. **Dynamic analysis**: tests the running system.
+- **Threat modeling**: asks what could go wrong across assets, entry points and trust boundaries, *before* release.
+- **Blue team** defends and responds. **Red team** runs an authorized realistic attack simulation. **Purple team** combines both to improve detection.
+- Every test needs **written authorization**, scope, times, rules of engagement, stop conditions, emergency contacts and a plan for handling results.
+- Social engineering exercises (phishing, impersonation, tailgating) test processes. Report gaps constructively and don't shame individuals.
+- For AI workflows, threat-model data flowing to unapproved services and unreviewed outputs that trigger changes.
+- Record findings with owners and corrective actions, then **verify the fixes**.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

@@ -12,6 +12,18 @@ A risk register tracks decisions and ownership. A control inventory names safegu
 
 Several branches want a shared AI help service. Governance assigns a service owner and sets limits on allowable patron data. Risk management evaluates potential disclosure and inaccurate answers. Compliance checks retention and contract terms. The release decision includes a human fallback, test evidence, and a review date. If a later test shows the service now gives misleading answers, governance gives the owner authority to pause it while risk and compliance responsibilities continue.
 
+## Key points
+
+- **Governance**: sets direction, accountability and decision rights.
+- **Risk management**: identifies and treats uncertainty that matters to objectives.
+- **Compliance**: checks that obligations are met and keeps evidence.
+- Build the program from business needs: the services to protect, their owners and the requirements that apply.
+- **NIST CSF functions**: Govern, Identify, Protect, Detect, Respond, Recover.
+- **Current profile** (today) vs. **target profile** (desired). The gap drives prioritized work.
+- Core tools: **risk register** (decisions and owners), **control inventory** (safeguards linked to risks), **evidence tracker** (what, who, when it expires).
+- A small, well-kept register can be enough. Current ownership and dependable evidence matter most.
+- Governance gives an owner authority to pause a service (e.g. an AI tool) if it starts misbehaving.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

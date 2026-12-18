@@ -24,6 +24,17 @@ flowchart TD
   B --> D["Private DNS resolves the service name"]
 ```
 
+## Key points
+
+- **Virtual network (VNet)**: a private network boundary with address spaces. **Subnets** divide it for workloads and controls.
+- **VNet peering** privately connects VNets. It isn't transitive and doesn't grant app permissions.
+- **Azure DNS** hosts public zones. **Azure Private DNS** resolves names inside linked private networks.
+- **Private endpoint**: a private IP in your VNet for a supported Azure service. Pair it with private DNS so names resolve correctly.
+- Creating a private endpoint may **not disable the public endpoint**. Check that separately.
+- **VPN Gateway**: encrypted tunnels over the internet, **site-to-site** (office) or **point-to-site** (individual user).
+- **ExpressRoute**: a *private* connection to Microsoft through a provider, for predictable bandwidth. Private ≠ encrypted, so decide on encryption separately.
+- **Public endpoint**: reachable over the internet but can still be restricted with auth and firewalls. App-level security is needed either way.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

@@ -12,6 +12,18 @@ A dashboard offers a current view for operational decisions. A scorecard compare
 
 When the apparent coverage rises from 94 to 99 percent, check whether protection improved or the denominator changed. A decommissioned batch can make a trend misleading if ownership is unclear. Label stale data and note how missing records are handled. For an AI service, measure the rate of important cases sent to manual review and compare it against an agreed threshold. A shift can reflect changing usage or model drift. Review representative examples before deciding what action fits.
 
+## Key points
+
+- Start with the **question** you want answered, then define how success is measured.
+- A percentage needs a trustworthy **denominator** (inventory). Flag unknown devices; don't silently drop them.
+- **KPI** = performance against a goal (e.g. critical patches applied on time).
+- **KRI** = a signal of rising exposure (e.g. unsupported internet-facing services).
+- An indicator is useful when it has a **threshold, time range, owner and planned response**.
+- **Dashboard**: current operational view. **Scorecard**: measures vs. targets. **Report**: trends, exceptions, interpretation and actions for an audience.
+- Tailor to the audience: executives need impact and funding; engineers need specific failing systems.
+- Before reporting a trend, check whether the denominator changed. Label stale data.
+- For AI services, track metrics such as the manual-review rate; a shift can mean changed usage or **model drift**.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

@@ -12,6 +12,18 @@ Wi-Fi travels through the air, so access and encryption depend on wireless secur
 
 Connected cameras and environmental sensors are Internet of Things devices. Industrial control systems monitor or control physical processes, such as heating or water treatment. Unplanned downtime or unsafe operation can be consequential. Inventory devices and firmware, restrict access paths, separate management traffic, and coordinate updates with operations owners. Some equipment cannot run a traditional endpoint agent. In that case, segmentation, access controls, and network monitoring can improve protection without assuming the equipment behaves like a laptop.
 
+## Key points
+
+- **Firewalls** allow or deny traffic by source, destination, protocol and port.
+- **Stateful** firewalls track connections and allow expected replies. **Application-aware** firewalls can recognize some apps.
+- Encryption limits what network devices can inspect. Weigh privacy, visibility and policy.
+- **IDS** detects and alerts. **IPS** can block traffic it sits in line with.
+- **Signature-based** detection matches known patterns. **Behavior/anomaly-based** detection flags unusual activity. Humans still validate alerts, including AI-assisted ones.
+- **Wi-Fi**: use the approved security mode, separate guest from internal networks, and prefer enterprise (individual) credentials over one shared passphrase.
+- **Bluetooth**: turn off unneeded radios and discoverability, remove stale pairings, keep devices updated.
+- **IoT and industrial control systems (ICS)** control physical things, so downtime can be dangerous. Inventory them, restrict access, separate management traffic and coordinate updates with operations.
+- When a device can't run an agent, protect it with segmentation, access control and network monitoring.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

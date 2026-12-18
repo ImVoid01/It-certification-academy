@@ -14,6 +14,17 @@ On departure, disable sign-in at the approved time, revoke sessions where suppor
 
 An impossible-travel alert can signal unusually distant sign-ins in a short period. A mobile network or VPN can create misleading locations, so corroborate it with device, session and timing evidence. Use the organization’s MFA and access policies to handle elevated risk.
 
+## Key points
+
+- Start from the **job**: department, functions, manager and required resources. Roles group permissions; role owners define them; managers approve membership.
+- Lifecycle: **joiner → mover → leaver**.
+- **Provisioning**: a distinct account, enrolled authenticator and approved access, then verify the person can do the work.
+- **Movers** need old permissions removed, not just new ones added. Otherwise **privilege creep** builds up.
+- **Access reviews** confirm each permission still has a business reason: dormant accounts, guests, privileged groups, exceptions, and accounts local to individual apps.
+- **Offboarding**: disable sign-in, revoke sessions, remove groups, transfer ownership of shared resources, keep audit evidence.
+- Service identities and AI agents need an owner, defined permissions, credential rotation, review dates and deprovisioning.
+- **Impossible-travel** alerts can be false positives (VPNs, mobile networks). Corroborate with device, session and timing evidence.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

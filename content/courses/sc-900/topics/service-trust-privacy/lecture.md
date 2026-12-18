@@ -12,6 +12,16 @@ Microsoft describes principles around control, transparency, security, strong le
 
 Use Service Trust Portal to gather provider assurance material for due diligence. Use tenant controls and audits to evaluate actual use, including identity assignments and information protection. Identify where evidence is current and where assumptions need confirmation from designated owners. If a customer process is still missing a retention rule, neither a provider assurance report nor a general privacy principle establishes that the rule has been implemented.
 
+## Key points
+
+- The **Service Trust Portal** gives access to Microsoft's audit reports, compliance documents and assurance material. Some documents have access restrictions.
+- Check a report's **audit period, products and geography** before relying on it.
+- Provider assurance covers **Microsoft's** controls, not how *you* configured your tenant. Gather your own evidence.
+- **Microsoft privacy principles**: control, transparency, security, strong legal protections, no content-based targeting, benefits to you.
+- Principles don't replace legal review, contracts or product-specific terms.
+- For data handling, confirm purpose, data categories, recipients and retention.
+- Use the Service Trust Portal for due diligence, and tenant controls and audits for actual use.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

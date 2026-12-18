@@ -25,6 +25,19 @@ flowchart TD
   G --> R["Resource"]
 ```
 
+## Key points
+
+- **Region** = a geographic area of connected datacenters.
+- **Availability zone** = a physically separate group of datacenters in a region, with independent power, cooling and networking.
+- Zone resilience only applies if you choose a zonal or zone-redundant service and SKU. Deploying to one zone isn't resilient by itself.
+- **Region pairs** exist for some platform purposes. They don't replicate your app automatically, and not every region is paired.
+- **Sovereign regions** are separate environments for government or jurisdictional needs. Check eligibility and data residency.
+- Hierarchy: **management group → subscription → resource group → resource**. Policies and access inherit downward.
+- **Resource group**: a logical container for resources with a shared lifecycle. A resource belongs to only one group, and deleting the group deletes its resources.
+- **Subscription**: the billing, quota and management boundary.
+- **Management group**: organizes subscriptions so governance can be applied above them.
+- Grant access at the narrowest suitable scope.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

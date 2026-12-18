@@ -12,6 +12,19 @@ Defender Vulnerability Management inventories weaknesses and supports remediatio
 
 A staff member receives a message with a malicious attachment. The email system records its delivery and any action taken. Endpoint telemetry records unusual activity on the workstation. Identity telemetry may show related account activity. XDR can correlate available signals to support a single investigation. Analysts review which entities are affected and consider response actions available to them. They also identify which software weaknesses should be fixed through vulnerability management. Retain supporting evidence and verify that each data source provided events during the relevant time.
 
+## Key points
+
+- **XDR (extended detection and response)** correlates signals from several products into one incident.
+- **Microsoft Defender XDR** relates endpoint, email, identity and cloud app evidence. The **Microsoft Defender portal** is the central console.
+- **Defender for Office 365**: email and collaboration protection (malicious links and attachments).
+- **Defender for Endpoint**: device protection and **EDR**.
+- **Defender for Identity**: detects suspicious activity using on-premises **Active Directory** signals.
+- **Defender for Cloud Apps**: discovery, visibility and governance of **cloud/SaaS apps** (a CASB).
+- **Defender Vulnerability Management**: inventories weaknesses and prioritizes fixes.
+- **Microsoft Threat Intelligence**: context on actors, indicators and infrastructure. Check it against your own evidence.
+- Don't confuse **Defender for Cloud** (Azure and cloud posture and workloads) with **Defender for Cloud Apps** (SaaS app visibility).
+- Available data and actions depend on licensing, permissions and onboarding.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

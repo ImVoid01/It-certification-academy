@@ -12,6 +12,17 @@ Azure Bastion enables supported remote administration of virtual machines over R
 
 A public library website receives unusual HTTP requests that match known undesirable patterns. WAF can apply configured application-layer rules. A widespread traffic surge against the public address may call for DDoS protections and incident monitoring. A management workstation trying to reach a VM should use the approved private administration path, such as Bastion. A web app needing a certificate follows the Key Vault access design. Test each path under expected use and check that alerts or logs reach the proper team.
 
+## Key points
+
+- **VNets and subnets** support segmentation.
+- **Network security groups (NSGs)**: allow or deny rules by protocol, address and port, applied to a subnet or network interface.
+- **Azure Firewall**: a managed, centralized firewall with logging. Routes must actually send traffic through it.
+- **Web Application Firewall (WAF)**: protects HTTP apps from common web attacks (layer 7).
+- **Azure DDoS Protection**: defends against volumetric and protocol-level denial-of-service attacks.
+- **Azure Bastion**: RDP or SSH to VMs from the portal **without a public IP** on the VM. Credentials and permissions still apply.
+- **Azure Key Vault**: stores and controls access to **secrets, keys and certificates**. Apps use managed identities to fetch only what they need; plan rotation.
+- Match tool to symptom: bad HTTP patterns → WAF; traffic flood → DDoS Protection; admin access → Bastion; certificates and secrets → Key Vault.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

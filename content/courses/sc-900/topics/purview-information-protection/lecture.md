@@ -12,6 +12,16 @@ Data loss prevention (DLP) policies identify selected conditions, such as sensit
 
 A library uses a sensitivity label for patron exports, restricts external sharing through an applicable DLP rule, and looks at Activity explorer to assess how often staff encounter the rule. Content explorer can help find classified files already in supported locations. Focus on where information is present, what protection follows it, and what happens when it moves.
 
+## Key points
+
+- **Know your data → protect it → prevent its loss.**
+- **Sensitive information types** and **trainable classifiers** identify data. Matches are signals, so review false positives and negatives.
+- **Content explorer**: where classified content lives. **Activity explorer**: what users are doing with labeled and sensitive content.
+- **Sensitivity labels** classify content and can add markings (headers, watermarks) and encryption.
+- **Label policies** publish labels to users and groups, set defaults or require labeling. The label is the *definition*; the policy controls *availability*.
+- **Data loss prevention (DLP)** detects risky actions (e.g. sharing sensitive data externally) and notifies, audits or blocks.
+- Test DLP in simulation or audit mode first, and give users approved ways to share legitimately.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

@@ -14,6 +14,20 @@ Record the scenario, impact, current controls, response, owner, review date, and
 
 For an AI-assisted service, assess the data, the model, and the surrounding workflow. A change to training data can affect model integrity. Record who approves dataset updates and what evidence shows the resulting service still meets its objectives.
 
+## Key points
+
+- Risk considers **likelihood × impact** for a scenario involving an **asset**, a **threat** and a **vulnerability** (e.g. a missing screen lock).
+- Lifecycle: define scope → inventory assets → identify scenarios → estimate likelihood and impact → rank → respond → document → revisit.
+- Qualitative scales (low/medium/high) work only if each level is clearly defined.
+- Four responses:
+- **Avoid**: stop the activity.
+- **Mitigate**: add controls.
+- **Transfer**: insurance or contract (legal and reputational impact doesn't fully transfer).
+- **Accept**: an informed decision by the right owner.
+- **Inherent risk** = before controls. **Residual risk** = what remains after controls.
+- The **risk register** records scenario, impact, controls, response, owner, review date and residual risk.
+- Reassess when things change (new partners, updates, incident patterns). For AI, assess the data, model and workflow.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

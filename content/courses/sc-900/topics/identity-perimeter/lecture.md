@@ -12,6 +12,17 @@ Federation is an arrangement under which one party accepts trusted authenticatio
 
 Federation can enable single sign-on, but they describe different things. Single sign-on is a user experience of reusing a sign-in across applications. Federation describes a trust pattern. The shared application still needs to decide what the visiting employee can do and to remove access when the partnership ends.
 
+## Key points
+
+- People work from anywhere, so **identity is the primary security perimeter**, not network location.
+- Access decisions combine identity proof with policy, role and context. **Workload identities** are subjects too.
+- A **directory** stores identities and attributes. An **identity provider (IdP)** verifies identities and issues tokens. One platform can do both, but they're different functions.
+- **Active Directory Domain Services (AD DS)**: a traditional on-premises Windows directory (group policy, domain join, Kerberos).
+- **Microsoft Entra ID**: a cloud identity and access service for modern apps.
+- **Federation**: one party trusts authentication from another IdP (e.g. via **SAML** or **OpenID Connect**). The app validates the issuer and audience, then applies its *own* authorization.
+- **SSO** is a user experience (sign in once); **federation** is a trust relationship. They're related but not the same.
+- Federation trusts have scope, signing keys and lifecycle duties. Remove access when the partnership ends.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

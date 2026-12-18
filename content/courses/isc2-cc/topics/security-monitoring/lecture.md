@@ -12,6 +12,18 @@ AI-assisted grouping can make repetitive alerts easier to handle. Review which f
 
 Threat actors can include financially motivated criminals, insiders, activists, espionage groups, or opportunists. Different motivations affect what they pursue, but do not infer identity from one indicator. Cyber threat intelligence adds assessed context about relevant actors, behaviors and indicators. A shared address may have innocent users. Compare intelligence with local evidence and time ranges before blocking. A framework such as MITRE ATT&CK helps describe observed adversary behaviors consistently and identify detection gaps. Use it to organize findings and communicate what is known.
 
+## Key points
+
+- An **event** is any recorded occurrence. Patterns of events (many failures, then a success from a new device) can warrant investigation.
+- Collect identity, endpoint, network, cloud and app logs that support real detection use cases.
+- Keep timestamps, actors, resources, outcomes and correlation IDs. **Synchronize clocks** and protect log access and retention.
+- A **SIEM** centralizes logs and correlates events into alerts.
+- **Triage** asks: is it credible, what does it affect and how urgent is it? Weigh confidence, asset importance, scope and impact.
+- Group duplicate alerts into one ticket without losing the evidence. Record why a priority was chosen.
+- AI-suggested explanations are **hypotheses to verify**, especially before disabling accounts or stopping services.
+- **Threat actors**: criminals, insiders, activists, espionage groups, opportunists. Don't infer identity from one indicator.
+- **Threat intelligence** adds context; compare it with local evidence before blocking. **MITRE ATT&CK** describes adversary behaviors and reveals detection gaps.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

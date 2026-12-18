@@ -10,6 +10,17 @@ Azure Monitor collects and analyzes telemetry using metrics and logs across supp
 
 Imagine that a book-search page becomes slow. Check application latency and dependencies in Application Insights. Query relevant logs to see which requests fail. Set an alert for a meaningful threshold and sustained duration. Check Service Health if several unrelated workloads in the same region fail at once. Review Advisor later for recommended long-term improvements. Separate immediate evidence and response from recommendations for future changes.
 
+## Key points
+
+- **Azure Advisor**: recommendations for **cost, security, reliability, operational excellence and performance**. Check them against business needs before acting.
+- **Azure Service Health**: Azure issues, planned maintenance and advisories affecting *your* subscriptions. **Azure status page**: global platform view. **Resource Health**: one specific resource.
+- An Azure incident doesn't rule out a bug in your own app.
+- **Azure Monitor**: collects and analyzes **metrics and logs**.
+- **Log Analytics**: query logs, usually with **KQL** (Kusto Query Language).
+- **Alerts**: trigger on conditions and call **action groups**.
+- **Application Insights**: application performance monitoring (requests, dependencies, errors, latency).
+- Rule of thumb: Monitor and App Insights for *now* (respond), Advisor for *later* (improve).
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

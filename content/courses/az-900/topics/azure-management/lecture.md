@@ -12,6 +12,16 @@ Handle secrets outside source code and review changes before production deployme
 
 Azure Arc can bring supported machines, Kubernetes clusters and services outside Azure into Azure-style management. A library with local servers and cloud resources can use supported Arc capabilities for inventory and governance while servers remain in their existing locations. Arc does not itself migrate the workload to Azure. Verify the particular Arc agent or connected service required and plan connectivity, ownership and costs before enabling management features.
 
+## Key points
+
+- **Azure portal**: a browser GUI. **Cloud Shell**: a browser-hosted shell. **Azure CLI** and **Azure PowerShell**: command-line tools for automation that also run locally.
+- All tools act with *your* identity and permissions.
+- **Infrastructure as code (IaC)**: infrastructure defined in version-controlled files, giving review, repeatability and a change history.
+- **Azure Resource Manager (ARM)**: Azure's management and deployment layer. Every tool goes through it.
+- **ARM templates**: declarative JSON. **Bicep**: a more concise declarative language that compiles to ARM.
+- Keep secrets out of templates. Templates recreate infrastructure, **not your data**, so you still need data backups.
+- **Azure Arc**: extends Azure management and governance to servers, Kubernetes and services *outside* Azure (on-premises or other clouds). It does not migrate them.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

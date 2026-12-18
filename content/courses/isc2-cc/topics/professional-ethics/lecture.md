@@ -12,6 +12,20 @@ Due care means taking reasonable protective action given a foreseeable risk and 
 
 A manager asks you to remove an unfavorable result from a security report. Clarify whether the data is inaccurate and document any justified correction. If the result is accurate and material, preserve it and use an appropriate reporting or escalation channel. Separate confirmed facts from estimates. An ethical decision also considers who has a legitimate need to see sensitive evidence. Publishing raw records to prove a point can expose the very people you are trying to protect.
 
+## Key points
+
+- Stay within the **authority you were given**. Don't browse unrelated data; report concerns through the approved process.
+- **ISC2 Code of Ethics**: the four canons:
+- Canon 1: Protect society, the common good, public trust and infrastructure.
+- Canon 2: Act honorably, honestly, justly, responsibly and legally.
+- Canon 3: Provide diligent and competent service to principals.
+- Canon 4: Advance and protect the profession.
+- In practice: record accurately, respect privacy, escalate risks properly and admit the limits of your competence.
+- **Due care** = taking reasonable protective action for a foreseeable risk (*doing* the right thing).
+- **Due diligence** = ongoing investigation and verification that supports that action (*checking* it's right).
+- Never suppress accurate, material findings. Correct real errors with documentation and escalate when needed.
+- Separate facts from estimates, and don't expose sensitive evidence to "prove a point".
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

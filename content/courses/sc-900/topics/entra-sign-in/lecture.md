@@ -14,6 +14,17 @@ Do not confuse protection at password creation with detection at sign-in. A disa
 
 A library with desk workers on shared devices should test enrollment and recovery for the chosen method. Explain how to report unexpected sign-in prompts and lost authenticators. Test how staff regain access without weakening identity proof. A tenant-wide policy change should be staged with appropriately managed emergency access and monitored sign-in results.
 
+## Key points
+
+- Entra authentication methods include passwords, **Microsoft Authenticator**, **passkeys / FIDO2 security keys** and **Windows Hello for Business**. Availability depends on policy and licensing.
+- **MFA** = evidence from multiple factor categories.
+- **Phishing-resistant** methods (e.g. passkeys) use cryptography tied to the real service.
+- **Passwordless** = no reusable password at sign-in. It still needs safe enrollment, recovery and device handling.
+- **Entra Password Protection** blocks weak or banned passwords *when they're created or changed*.
+- **Self-service password reset (SSPR)** lets eligible users reset passwords with registered methods. **Password writeback** can push changes to on-premises AD in some hybrid setups.
+- Three different layers: password protection (prevention at creation), MFA (evidence at sign-in), risk-based controls (contextual signals).
+- Test enrollment and recovery for real work situations (shared devices, lost authenticators). Stage tenant-wide changes with emergency access accounts.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

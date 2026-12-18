@@ -10,6 +10,15 @@ Software as a service provides a completed application. A staff member signs int
 
 The library’s old indexing service needs a custom background system package. IaaS can accommodate that dependency with a larger management burden. If a supported managed platform can run the new search interface, PaaS can reduce platform maintenance. If an existing product satisfies all requirements, SaaS can shift responsibility for the application itself. One organization can use all three. Compare the parts each party operates, the controls available, and the effort to recover the service after failure.
 
+## Key points
+
+- **IaaS**: you get compute, storage and networking. **You manage** the OS, software, patching and recovery. Best for legacy apps needing OS control.
+- **PaaS**: the provider runs the platform and runtime. **You manage** your code, data, access and configuration. Check supported runtimes first.
+- **SaaS**: a finished application. **You manage** who has access, what data goes in and your tenant settings.
+- Moving IaaS → PaaS → SaaS, the customer operates less and has less control.
+- **Under every model, the customer is responsible for its data and access.**
+- One organization can use all three. Compare who operates what, the controls available and the recovery effort.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

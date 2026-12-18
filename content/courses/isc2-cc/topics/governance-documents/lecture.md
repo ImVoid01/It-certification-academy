@@ -12,6 +12,17 @@ Suppose the library’s policy requires protection of patron data on portable de
 
 The policy gives an auditor evidence of management’s direction. A configuration report can show which devices meet the standard at a point in time. A ticket records that someone followed the exception procedure. None of these proves every device behaves as expected under every condition. Sample devices, reconcile exceptions, and check whether recent changes altered scope. For AI services, apply the same hierarchy to permitted datasets, review of outputs, and ownership of exceptions.
 
+## Key points
+
+- **Laws and regulations** are binding where they apply. **Contracts** bind the parties. **Policies** state management's direction.
+- Resolve conflicts with legal and compliance owners, especially across jurisdictions.
+- **Framework**: organizes outcomes for assessing and improving a program (e.g. NIST CSF).
+- **Standard**: specific, measurable requirements (e.g. ISO standards, CIS Benchmarks as baseline input).
+- **Procedure**: step-by-step how-to instructions. **Guideline**: a recommendation, not mandatory.
+- The chain runs policy (why) → standard (what) → procedure (how). Procedures change with tools while the policy's purpose stays.
+- Evidence has limits: a policy shows intent, a report shows a point in time, a ticket shows a procedure was followed. Sample and reconcile.
+- Apply the same hierarchy to AI services: permitted data, output review and exception ownership.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

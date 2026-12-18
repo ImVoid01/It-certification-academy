@@ -10,6 +10,16 @@ A compliance score reflects progress through scored actions for the selected ass
 
 For a library evaluating a records workload, an improvement action might require access reviews with evidence. Assign the control owner, select the accounts reviewed, and record the review date and outcomes. Verify that removed access is actually gone. An assessment can show the action as completed, but an auditor still needs evidence that the review addressed the correct information and systems.
 
+## Key points
+
+- The **Microsoft Purview portal** is the home for data security, governance and compliance tools. What you see depends on licensing and roles.
+- Scope roles to responsibilities (e.g. compliance analyst vs. records manager).
+- **Compliance Manager** tracks **assessments** against regulations, standards and templates, with controls, **improvement actions** and evidence.
+- Actions can be **Microsoft-managed, customer-managed or shared**. Assign owners and keep evidence current.
+- **Compliance score** measures progress on scored actions. It **does not certify legal compliance** or predict regulatory outcomes.
+- Make sure an assessment's scope matches your real services and obligations.
+- "Completed" in the tool still needs evidence (e.g. an access review covered the right accounts and removed access is really gone).
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

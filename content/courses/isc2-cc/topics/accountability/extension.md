@@ -16,6 +16,17 @@ A log entry stating that an account saved an approval provides audit evidence. I
 
 A library manager claims never to have approved the disposal of a batch of devices. Check whether the workflow used individually assigned identities, whether the manager’s session was authenticated at approval time, whether the manager had the required approval permission, and whether a protected record ties the approval to the precise disposal list. These checks separately assess authentication, authorization, accounting and the quality of evidence supporting non-repudiation.
 
+## Key points
+
+- **AAA** = authentication (who are you?), authorization (what may you do?), **accounting** (what did you actually do?).
+- Good activity logs record the action, target, result, time and a session ID that links back to the sign-in.
+- A sign-in event alone shows a possible link, not which request changed the data.
+- Logs are more reliable with synchronized clocks, individual accounts and protected audit records. **Shared logins weaken accountability.**
+- Denied attempts can still be logged, which helps spot patterns. Never log passwords or reusable secrets.
+- **Non-repudiation** = evidence that makes it hard to credibly deny an action. A digital signature ties a document version to a key.
+- A signature proves what *the key* signed, not who was at the keyboard. Key ownership, enrollment and compromise reports still matter.
+- Keep conclusions proportional to the evidence.
+
 ## References
 
 - [ISC2 Certified in Cybersecurity exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

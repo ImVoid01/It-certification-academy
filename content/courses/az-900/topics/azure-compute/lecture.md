@@ -12,6 +12,18 @@ Virtual Machine Scale Sets manage a group of VMs and can scale instance count ba
 
 Azure App Service can host web apps on a managed platform. A container platform is appropriate when the application is already distributed as a container or needs container-specific options. VM hosting provides more operating-system control and a greater operating load. For a library, use a managed web app for a supported catalog frontend, a function for asynchronous image work and a VM only where the service requires it. Verify scaling behavior, network integration and cost for each workload.
 
+## Key points
+
+- **Virtual machine (VM)**: full control of the guest OS (IaaS). Needs a size, image, disks and networking. Disks and other parts can cost money separately.
+- **Containers** package an app and its dependencies and share the host kernel, giving consistent deployments.
+- **Azure Container Instances**: run containers with no orchestrator. **Container Apps**: managed app deployment and scaling. **AKS**: managed Kubernetes for full orchestration control.
+- **Azure Functions**: event-driven serverless code.
+- **VM Scale Sets**: a group of VMs that can scale with demand.
+- **Availability sets**: spread VMs across fault and update domains. **Availability zones** protect against a larger, datacenter-level failure.
+- **Azure Virtual Desktop**: delivers remote desktops and apps to users.
+- **App Service**: a managed platform for web apps.
+- Rule of thumb: managed web app for websites, Functions for event-driven jobs, a VM only when you need OS control.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

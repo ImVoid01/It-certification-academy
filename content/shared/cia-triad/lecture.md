@@ -74,9 +74,21 @@ A single control can serve multiple goals or create operational friction. Strong
 
 In exam scenarios, look for the outcome the question emphasizes. If the question asks why signed updates are verified before installation, focus on detecting unauthorized changes and establishing origin. If it asks what keeps checkout working during server maintenance, focus on continued access. If it asks what protects the contents of a stolen encrypted backup, confidentiality is the immediate goal. The same case may affect several properties, so read the specific question carefully.
 
-## Key takeaways
+## Key points
 
-Ask who may see the data, what makes the data trustworthy, and when the people who depend on it need access. Use those questions to identify the property at risk, then pick a control that addresses the observed problem. When several properties are affected, name each effect and support it with evidence.
+- Three questions: **who may see it** (confidentiality), **what makes it trustworthy** (integrity), **when is it needed** (availability)?
+- **Confidentiality**: only the authorized audience can see the information. Enforced with access decisions and encryption in transit and at rest.
+- Sending data to the wrong recipient is a confidentiality failure, even if nothing is changed or offline.
+- **Privacy** goes further: should the data be collected at all, for how long and why.
+- **Integrity**: information is protected from improper change or destruction, while legitimate changes still happen.
+- Integrity controls: validation, restricted write access, approval workflows, protected audit logs and version history.
+- A **hash** match helps only if the reference value is trustworthy. A **digital signature** also ties the data to a signer.
+- **Availability**: authorized users get timely access when they need it.
+- **Redundancy** keeps a service running but can copy bad edits. **Backups** restore a good state but take time. Test recovery, not just backup jobs.
+- Diagnose by effect: unauthorized disclosure → confidentiality; improper change → integrity; lost access → availability.
+- One incident can hit **several properties**. Name each effect and back it with evidence.
+- Controls involve trade-offs (e.g. MFA protects confidentiality and integrity but can hurt availability without a recovery option).
+- In exam questions, focus on the outcome the question asks about.
 
 ## References
 

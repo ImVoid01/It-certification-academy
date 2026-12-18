@@ -12,6 +12,17 @@ Azure Cost Management tools can analyze costs by scope, filter usage, track tren
 
 Tags are key-value metadata such as department, environment, or cost center. Standardize the values and decide who applies them. Tags do not inherently flow down from a subscription or resource group to every resource. Configure supported inheritance or policy as appropriate and check that the billing view reflects the desired tags. Compare actual spend against assumptions after launch. In the library, a training resource with an owner and expiry tag is easier to review than an unclassified resource with no contact.
 
+## Key points
+
+- Cost depends on service type, size, **region**, usage, traffic, storage and pricing terms.
+- Deallocated VMs stop compute charges, but **disks and networking can keep costing money**. Model the whole workload.
+- **Pricing calculator**: estimates the cost of resources *before* you create them. It's an estimate based on your assumptions, not an invoice.
+- **Azure Cost Management**: analyzes actual spend, filters by scope, tracks trends and sets **budgets and alerts**.
+- A budget alert **notifies**; it does not stop resources by itself.
+- **Tags** are key-value metadata (department, environment, cost center) that make spend attributable.
+- Tags **don't automatically inherit** to resources. Use supported inheritance or Azure Policy.
+- Compare actual spend against your assumptions after launch.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

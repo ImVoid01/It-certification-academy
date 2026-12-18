@@ -12,6 +12,30 @@ Locally redundant storage (LRS) replicates within a primary location. Zone-redun
 
 AzCopy is a command-line tool for supported transfers. Azure Storage Explorer gives a graphical way to browse and move data. Azure File Sync can synchronize Azure Files with Windows Server file shares and cache frequently used data locally. Azure Migrate helps assess and migrate supported workloads, including servers. Azure Data Box can assist with large offline data transfers where network bandwidth or time is constrained. A migration plan should verify permissions, data integrity, and the destination before retiring the source.
 
+## Key points
+
+- Storage services:
+- **Blob Storage**: objects such as images, scans and backups.
+- **Azure Files**: managed file shares.
+- **Queue Storage**: messages that decouple app components.
+- **Table Storage**: schemaless, key-addressed structured data.
+- A **storage account** is the management and billing boundary. **General-purpose v2** supports several services; premium accounts suit specific workloads.
+- **Access tiers**: **Hot** (frequent access) → **Cool** → **Cold** (cheaper to store, pricier to access) → **Archive** (offline; must be **rehydrated** first).
+- Minimum retention periods and transaction costs affect which tier is cheapest.
+- **Redundancy options**:
+- **LRS**: copies within one location.
+- **ZRS**: copies across zones in the primary region.
+- **GRS**: adds a secondary region.
+- **GZRS**: zones plus a secondary region.
+- **RA-** variants: add a readable secondary endpoint.
+- Geo-replication is **asynchronous** (recent writes can be lost), and replication is not a backup.
+- Data movement tools:
+- **AzCopy**: command-line transfers.
+- **Storage Explorer**: graphical browsing and moves.
+- **Azure File Sync**: syncs Azure Files with Windows Server shares and caches data locally.
+- **Azure Migrate**: assesses and migrates workloads such as servers.
+- **Data Box**: large offline transfers when bandwidth is limited.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

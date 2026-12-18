@@ -14,6 +14,17 @@ A library uses a SaaS document service. A staff member makes a confidential file
 
 For a managed AI service, inventory the prompts and training data the customer submits, who can access outputs, and what controls the provider offers. A managed platform does not decide which patron data the library is allowed to send.
 
+## Key points
+
+- Cloud characteristics: **on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service**. Elasticity and metering can also run up costs.
+- **IaaS**: provider runs hardware and virtualization; customer manages the OS, apps, data and access.
+- **PaaS**: provider also runs the platform; customer manages the application and its configuration.
+- **SaaS**: provider supplies the finished app; customer still controls data use, user access and tenant settings.
+- Deployment models: **public, private, community, hybrid**. The service model says *who operates what*; the deployment model says *how and for whom* the cloud is organized.
+- **Shared responsibility**: the customer is always responsible for its data, access and settings (e.g. an over-shared SaaS link is the customer's problem).
+- Check the provider's actual documentation. The boundary differs between products.
+- With managed AI services, the customer still decides which data it may send and who sees the outputs.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

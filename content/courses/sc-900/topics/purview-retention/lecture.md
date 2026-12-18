@@ -12,6 +12,16 @@ Sensitivity labeling and retention address different requirements. A payroll doc
 
 The library has ordinary project files and a set of formally approved board minutes. Use broad policies for the locations with common retention requirements. Use item-level labels for records that need a distinct period or disposition review. Preserve material required by a case or legal hold. Verify outcomes before any deletion and report what was retained, by which control and for which purpose.
 
+## Key points
+
+- Some records **must be kept**; other data **should be deleted** once its purpose ends. Agree the rules with legal and compliance.
+- **Retention policies**: broad retain or delete settings for whole *locations*.
+- **Retention labels**: item-level settings for specific content. Label policies publish them or apply them automatically.
+- **Records management**: declare items as records and manage **disposition review**.
+- A retention label can preserve a copy even after a user deletes the item from view.
+- **Sensitivity labels ≠ retention labels.** One protects content; the other controls how long it lives. Decide each separately.
+- Use broad policies for common needs and item labels for special records. Legal holds override deletion, so verify before disposing.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

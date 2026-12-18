@@ -12,6 +12,18 @@ Microsoft Purview offers capabilities for discovering, classifying and governing
 
 For a library moving document scans to Azure, use policy to require approved deployment locations, a delete lock for a critical resource when appropriate, and Purview to discover and classify supported data. Test each control against the behavior you intend. These products address different objects and different kinds of governance.
 
+## Key points
+
+- **Azure RBAC** controls *who can do what* (actions by users and identities).
+- **Azure Policy** controls *what configurations are allowed*. Effects include audit, deny and remediate.
+- An **initiative** is a group of related policy definitions. Assign policies at the scope that should follow them.
+- **Resource locks** block changes even for users who have permission:
+- **CanNotDelete**: read and modify allowed, delete blocked.
+- **ReadOnly**: read only, no management changes.
+- Locks inherit downward and apply to management (control-plane) operations, not necessarily to the data inside.
+- **Microsoft Purview**: discovers, classifies and governs data across sources. Discovery gives visibility; policies and access controls enforce.
+- Each tool governs something different, so test each one against what you intend.
+
 ## References
 
 - [Official AZ-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-900), accessed December 9, 2026.

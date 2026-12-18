@@ -24,6 +24,18 @@ flowchart TD
   D --> R
 ```
 
+## Key points
+
+- **Business continuity (BC)** keeps important activities running during a disruption (e.g. manual checkout).
+- **Disaster recovery (DR)** restores the technology and data behind those activities (e.g. rebuild the server, restore the database).
+- After recovery, **reconcile** manual transactions with the restored system.
+- A **business impact analysis (BIA)** maps dependencies and how impact grows over time.
+- **RTO** = target time to restore the service. **RPO** = maximum tolerable data loss, measured in time. A nightly backup can't meet a 15-minute RPO.
+- **Redundancy** gives an alternate path but can share risks (same building, same power).
+- Replication keeps recent data but can copy corruption too, so keep separate tested recovery copies.
+- Recovery plans must include the credentials, network routes and external services needed to restore.
+- AI services also depend on model versions, data and pipelines: roll back to a known version and validate outputs before full use.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

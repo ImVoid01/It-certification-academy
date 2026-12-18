@@ -12,6 +12,20 @@ Privileged Identity Management (PIM) can make users eligible to activate privile
 
 Microsoft Entra ID Protection identifies identity-related risk signals such as unusual sign-in behavior or possible credential compromise. A sign-in risk addresses a particular authentication event. User risk addresses the likelihood that the identity itself is compromised. Use sign-in logs and corroborating evidence, and evaluate supported Conditional Access integrations for risk response. An identity risk finding, an expired entitlement and a privilege activation request belong to different workflows, even when they concern one account.
 
+## Key points
+
+- **Microsoft Entra ID Governance** manages access across the joiner/mover/leaver lifecycle.
+- **Entitlement management**: bundles resources and policies into **access packages**, with an owner, approval path and expiration.
+- **Lifecycle workflows**: automate identity lifecycle steps.
+- **Access reviews**: designated reviewers confirm whether users or guests still need access. Decide whether results auto-apply.
+- Removing a guest's access and disabling the guest identity can be separate actions. Confirm which one the workflow does.
+- **Privileged Identity Management (PIM)**: **just-in-time**, time-limited role activation, optionally requiring justification, MFA or approval.
+- **Eligible** = can activate the role when needed. **Active** = has the role now. Monitor activations.
+- **Microsoft Entra ID Protection** detects identity risk.
+- **Sign-in risk**: this particular sign-in may not be legitimate.
+- **User risk**: the account itself may be compromised.
+- Risk can feed Conditional Access. Risk findings, expired entitlements and PIM requests are separate workflows.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

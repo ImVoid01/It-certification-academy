@@ -26,6 +26,18 @@ flowchart TD
   L --> P["Update plan"]
 ```
 
+## Key points
+
+- An **IR plan** defines roles, escalation, communications and authority *before* an incident.
+- Bring in owners, operations, legal and communications according to the plan. Make no public claims before the evidence is reviewed.
+- Lifecycle: **report → assess → contain → eradicate → recover and verify → review → update plan**. Phases can overlap.
+- **Containment** limits harm. **Eradication** removes the cause. **Recovery** restores safe operation.
+- Preserve evidence with **chain of custody** (who collected it, when, how it moved). Collect only what is needed.
+- Record decisions that trade availability for containment.
+- Don't paste confidential evidence into unapproved AI tools, and verify AI suggestions against primary evidence.
+- **Tabletop exercises** test decisions and communications. **Technical exercises** test real capability (e.g. restoring backups in time).
+- Findings need owners and due dates, then a retest. **Post-incident reviews** ask what made the incident possible.
+
 ## References
 
 - [Official ISC2 CC exam objectives](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), accessed December 9, 2026.

@@ -12,6 +12,19 @@ Hybrid identity connects an on-premises directory and cloud identity environment
 
 Consider a library with a local domain for workstations and Entra ID for cloud mail. Staff can use a coherent identity across environments when configured. The identity administrator must understand which source is authoritative, when attribute changes sync, and how account disablement affects each sign-in path. Test how an access change propagates and how administrators recover if the local connection is unavailable.
 
+## Key points
+
+- **Microsoft Entra ID** is a cloud directory and identity service. A **tenant** is an organization's directory boundary.
+- Identity types: **users** (members and guests), **groups**, **devices** (which can inform access policy) and **workload identities**.
+- An **app registration** defines an app; a **service principal** represents it in a tenant.
+- A **managed identity** is a special service principal for an Azure resource. It gets tokens with **no stored secret**, but still needs least-privilege permissions and a visible owner.
+- **Hybrid identity** connects on-premises AD DS with Entra ID using sync tools.
+- Hybrid sign-in options:
+- **Password hash sync (PHS)**: password hashes are synced to the cloud.
+- **Pass-through authentication (PTA)**: on-premises agents validate passwords.
+- **Federation**: a separate identity provider handles authentication.
+- Know which directory is **authoritative**, when changes sync, how disabling an account affects each path and how to recover if the on-premises link fails.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

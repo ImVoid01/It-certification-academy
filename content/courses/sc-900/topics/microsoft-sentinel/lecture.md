@@ -25,6 +25,18 @@ flowchart TD
   T --> W["Approved response workflow"]
 ```
 
+## Key points
+
+- **SIEM** = collect and correlate logs and detections from many sources. **SOAR** = automate and orchestrate response.
+- **Microsoft Sentinel** is a cloud-native SIEM and SOAR.
+- **Data connectors** bring in telemetry. Verify which fields and events actually arrive, and collect only what you need.
+- **Analytics rules** detect suspicious patterns and group related alerts into **incidents**.
+- **Hunting**: proactively searching for threats that existing detections miss.
+- **Workbooks**: dashboards that summarize activity.
+- **Automation rules and playbooks** triage, notify or gather evidence. Give them explicit permissions and safe conditions.
+- Disruptive actions (blocking accounts, isolating devices) may need review or confidence thresholds. Analysts must be able to intervene.
+- A single signal (e.g. odd sign-in location) is a **lead**. Corroborate it with VPN and device evidence.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.

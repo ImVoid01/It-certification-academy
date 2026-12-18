@@ -12,6 +12,17 @@ Microsoft Purview Audit supplies records of supported user and administrative ac
 
 In a library example, a report of possible bulk export could start with Insider Risk Management signals. Audit can clarify the account and activity timeline. An approved eDiscovery case can preserve and review records relevant to a legal request. Define authorization and retention at each stage. A person who can view an alert does not automatically need access to all documents in a case.
 
+## Key points
+
+- **Insider Risk Management**: policy-based detection of risky user activity, with role separation and privacy settings. An indicator is a **lead, not proof of intent**.
+- Consider privacy and labor requirements before configuring monitoring.
+- **eDiscovery**: legal and compliance cases. **Search → hold (preserve) → review → export**, with a defined scope, custodians, time period and case access.
+- Holds and retention rules interact, so check policy before deleting anything.
+- **Audit**: records of user and admin activities. Detail and retention depend on licensing and event type.
+- An audit record shows *an account* did something, not *who* controlled it or *why*. Correlate with identity and device evidence.
+- Typical flow: Insider Risk raises a signal → Audit builds the timeline → eDiscovery preserves records for a legal case.
+- Viewing an alert doesn't mean you need access to every case document. Use need-to-know.
+
 ## References
 
 - [Official SC-900 exam objectives](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900), accessed December 9, 2026.
